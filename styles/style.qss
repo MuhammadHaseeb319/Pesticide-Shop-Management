@@ -1,0 +1,15 @@
+QWidget {
+    font-size: 12pt;
+}
+
+QPushButton {
+    padding: 8px;
+}
+
+QLineEdit {
+    padding: 6px;
+}
+
+QTableWidget {
+    gridline-color: gray;
+}
